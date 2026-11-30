@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979843039249",
+    "restype": "watchface",
+    "name": "时之自由",
+    "description": "### 玩法\n- **首次使用**：持续按住屏幕下半部约 1 秒启动，等待线条生长动画结束并出现时间。\n- 时间显示后，单击可收回数字，再点一下可展开。连续轻点五下，细线会绕成五角星；再点一下收起五角星，回到时间。\n- **退出或更换**：首次激活期间请等到时间出现，再长按进入系统表盘选择。若当前正显示五角星，轻点一下回到时间后再操作。\n\n### How to play\n- **First use:** Hold the lower half of the screen for about one second, then wait for the thread animation to finish and the time to appear.\n- Tap to hide the digits and tap again to reveal them. Tap five times quickly to form a star, then tap once to return to the time.\n- **Switch watch faces:** Wait until the time appears after first activation. If the star is on screen, tap once to return to the time, then touch and hold to open the system picker.\n\n### 售后支持 / Support\n任何体验问题以及意见都可以联系我。安装或使用遇到问题时，欢迎私信 Kidming，附上手环完整型号和问题截图，我会帮你排查。\n\nPlease message Kidming with any issues or feedback. For installation or usage problems, include your exact band model and a screenshot so I can help.",
+    "preview": [
+      "media/时之自由-01-点按展开数字-动态演示.webp",
+      "media/时之自由-02-五击五角星-动态演示.webp",
+      "media/时之自由-03-首次长按激活-动态演示.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.9.0",
+      "file_name": "downloads/时之自由.bin",
+      "versionCode": 2304
+    },
+    "xmb10nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/时之自由.bin",
+      "versionCode": 2304
+    },
+    "xmb11": {
+      "version": "0.9.0",
+      "file_name": "downloads/时之自由.bin",
+      "versionCode": 2304
+    },
+    "xmb11nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/时之自由.bin",
+      "versionCode": 2304
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
